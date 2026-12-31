@@ -50,7 +50,7 @@ I refitted each model by maximum likelihood and compared them using the Akaike i
 I used the simple logistic model’s steepness parameter β to measure how sharply choices changed along the continuum. I also used the area under the receiver operating characteristic curve (AUC) to measure how well participants distinguished the two sides of the continuum.
 
 <p align="center">
-  <img src="plots/roc.png" alt="ROC curves and participant-level changes in logistic steepness and AUC for intact, low-pass and high-pass faces" width="720">
+  <img src="./plots/roc.png" alt="ROC curves and participant-level changes in logistic steepness and AUC for intact, low-pass and high-pass faces" width="720">
 </p>
 
 <p align="center">
